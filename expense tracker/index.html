@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPENSE TRACKER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="topbar">
+        <form id="taskForm">
+            <div class="bar">
+                <div>EXPENSE TRACKER</div>
+            </div>
+            <div>EMPLOYEE NAME</div>
+            <input type="text" id="EMPLOYEE NAME" placeholder="name" required />
+            <div>AMOUNT $</div>  
+            <input type="number" id="taskDesc" placeholder="eg:2000" required />
+            <div>CATEGORY</div>  
+            <input type="text" id="cat" placeholder="eg:food,shopping.." required/>
+            <div>DATE</div>  
+            <input type="date" id="Date" required />
+            <button type="submit">ADD EXPENSE</button>
+        </form>
+        <div id="expenseList" class="expense-list">
+            
+        </div>
+    </section>
+  <script src="script.js"></script>
+</body>
+</html>
